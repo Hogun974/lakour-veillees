@@ -26,7 +26,7 @@ Veillées.
 
 ## 1. Ce qu'il faut
 
-- **Foundry VTT v14** (testé avec la 14.370), avec sa licence, installé chez vous ou chez un hébergeur, et joignable par vos
+- **Foundry VTT v14** (testé avec la 14.371), avec sa licence, installé chez vous ou chez un hébergeur, et joignable par vos
   joueurs depuis Internet (redirection de port, ou hébergeur). Aucun système de jeu à acheter : le système est fourni.
 - **6 à 18 joueurs** (ou 1 à 4 humains complétés par des joueurs IA, en **Petite tablée**), chacun avec un navigateur récent
   et, de préférence, un micro ; une caméra si l'on veut se voir (§ 6).

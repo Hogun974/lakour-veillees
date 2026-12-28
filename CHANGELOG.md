@@ -4,6 +4,13 @@ Deux numéros de version avancent ensemble : celui du **système** `lakour-loups
 `lakour-veillees`. Chaque publication GitHub (étiquette `v<version du système>`) emporte les deux, plus le monde vierge.
 Le moteur commun `lakour-mj-ia` a son propre journal dans [son dépôt](https://github.com/Hogun974/lakour-mj-ia).
 
+## Système 0.14.4 · Contenu 0.17.4 — 28 décembre 2026
+
+- **Foundry 14.371** : contenu validé avec les schémas de cette version.
+- **Carte de Brumecombe** : les repères « Brumecombe » et « Place du village » étaient totalement transparents ; Foundry les
+  jetait au chargement, et le MJ IA ne les voyait pas. Ils sont conservés, toujours cachés aux joueurs.
+- Moteur MJ IA 0.50.0.
+
 ## Système 0.14.3 · Contenu 0.17.3 — 9 novembre 2026
 
 - **Jetons peints retouchés** : Messager (rouleau cacheté, sans écriture), Lavandière (teint naturel), Chasseur de primes

@@ -73,7 +73,8 @@ test("étiquettes des pièces : pas de doublon d'un libellé gravé, aucun texte
   const pieces = village.drawings.filter(d => d.text);
   // Le placement du MJ IA lit les pièces dans les dessins cachés : « Brumecombe » et « Place du village » restent.
   assert.deepEqual(pieces.map(d => d.text).sort(), ["Brumecombe", "Place du village"]);
-  const affiches = pieces.filter(d => (d.textAlpha ?? 1) > 0);
+  for (const d of pieces) assert.ok(d.textAlpha > 0, `« ${d.text} » : opacité 0, Foundry jetterait ce dessin (aucun contenu visible)`);
+  const affiches = pieces.filter(d => (d.textAlpha ?? 1) > 0.05);
   for (const d of affiches) assert.ok(!graves.has(d.text), `« ${d.text} » est déjà gravé sur le fond : texte affiché en double`);
   // Foundry écrit le texte d'un dessin au centre de son rectangle : deux textes affichés ne doivent pas tomber au même endroit.
   const centre = d => [d.x + d.shape.width / 2, d.y + d.shape.height / 2];

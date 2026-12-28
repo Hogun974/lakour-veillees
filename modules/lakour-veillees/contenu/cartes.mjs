@@ -70,10 +70,10 @@ export function scene({ cle, nom, plan, description, decor, visionDesJetons = fa
   PLANS[cle] = plan;
   prevoirPlans();
   // Restent les étiquettes de pièces (MJ seulement ; le placement du MJ IA lit leur texte et leur rectangle). Celles dont le nom
-  // est déjà gravé sur le fond (« Brumecombe » au cartouche, « Place du village ») gardent leur texte mais ne l'affichent pas :
+  // est déjà gravé sur le fond (« Brumecombe » au cartouche, « Place du village ») gardent leur texte, presque transparent (0 : Foundry refuse un dessin sans rien de visible et le jette au chargement) :
   // sinon il se superpose au centre de la pièce (« Brumecombe », pièce de toute la carte, tombait sur la place, au Puits).
   const graves = new Set(textesGraves(fondSVG(plan, "2d", decor).svg));
-  s.drawings = s.drawings.filter(d => d.hidden).map(d => (graves.has(d.text) ? { ...d, textAlpha: 0 } : d));
+  s.drawings = s.drawings.filter(d => d.hidden).map(d => (graves.has(d.text) ? { ...d, textAlpha: 0.01 } : d));
   s.tokenVision = visionDesJetons;
   if (obscurite !== null) s.environment.darknessLevel = obscurite;
   const _id = identifiant(`scenes:${cle}`);

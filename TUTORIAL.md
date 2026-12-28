@@ -29,7 +29,7 @@ The screenshots below show the French interface; every label quoted here is the 
 
 ## 1. What you need
 
-- **Foundry VTT v14** (tested with 14.370), with its licence, installed on your machine or at a host, and reachable by your
+- **Foundry VTT v14** (tested with 14.371), with its licence, installed on your machine or at a host, and reachable by your
   players over the Internet (port forwarding, or a hosting service). No game system to buy: the system is provided.
 - **6 to 18 players** (or 1 to 4 humans plus AI players, in **Small table** mode), each with a recent browser and, ideally,
   a microphone; a camera if you want to see each other (§ 6).
